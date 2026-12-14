@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hola, soy Martina 👋
 
-<!--
-**Marti558/Marti558** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista en Computación y estudiante de la Licenciatura en Ciencias de la Computación en la Universidad Nacional de Córdoba.
 
-Here are some ideas to get you started:
+Busco mi primera pasantía o trabajo en tecnología para aplicar lo que aprendí, trabajar en equipos reales y seguir creciendo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Intereses
+- Sistemas operativos: concurrencia, procesos y sincronización
+- Ciberseguridad: análisis de malware y vulnerabilidades
+- Desarrollo de software y resolución de problemas
+
+## Tecnologías
+- **Lenguajes:** C, Python, SystemVerilog
+- **Frameworks y herramientas:** FastAPI, API REST, Git
+- **Metodologías:** Agile
+
+## Contacto
+- LinkedIn: www.linkedin.com/in/marti-sanchez-15a97b282
